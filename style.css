@@ -1,0 +1,65 @@
+/* Estilo base - Negro Absoluto */
+body {
+    background-color: #000000 !important;
+    color: #ffffff;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    padding: 20px;
+    margin: 0;
+}
+
+h1 {
+    color: #444;
+    font-size: 1.2rem;
+    text-transform: uppercase;
+    letter-spacing: 3px;
+    margin-top: 40px;
+}
+
+/* El cuadro del Beat con Amarillo Neón */
+.reproductor {
+    background: #050505;
+    border: 1px solid #1a1a1a;
+    padding: 20px;
+    border-radius: 2px;
+    max-width: 450px;
+    margin-bottom: 15px;
+    transition: all 0.5s cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+/* Animación Neón Amarillo al pasar el mouse */
+.reproductor:hover {
+    border-color: #ccff00; /* Amarillo Neón */
+    box-shadow: 0 0 20px rgba(204, 255, 0, 0.4);
+    transform: translateX(10px); /* El movimiento que te gusta */
+}
+
+.btn-volver {
+    background-color: #000000;
+    color: #ffffff;
+    border: 1px solid #ffffff;
+    padding: 10px 25px;
+    font-size: 14px;
+    text-transform: uppercase;
+    letter-spacing: 2px;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    margin-top: 20px;
+}
+
+.btn-volver:hover {
+    background-color: #ccff00; /* Amarillo Neón al volver */
+    color: #000000;
+    border-color: #ccff00;
+}
+/* Esto vuelve el reproductor blanco en una versión oscura/gris que no molesta */
+audio {
+    filter: invert(100%) hue-rotate(180deg) brightness(1.5);
+    width: 100%;
+    max-width: 400px;
+    opacity: 0.8; /* Lo hace un poco transparente para que se vea lo de atrás */
+}
+
+/* Cuando pasas el mouse (o el dedo), se ilumina */
+audio:hover {
+    opacity: 1;
+}
